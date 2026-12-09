@@ -1,0 +1,57 @@
+<svg width="680" height="340" viewBox="0 0 680 340" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="heartBg" cx="72%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#2b0d16" />
+      <stop offset="65%" stop-color="#11090d" />
+      <stop offset="100%" stop-color="#09080c" />
+    </radialGradient>
+    <style>
+      .hud-text { font-family: 'Courier New', monospace; fill: #fb7185; font-size: 11px; letter-spacing: 2px; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #f8fafc; font-size: 28px; font-weight: 300; letter-spacing: 3px; }
+      .desc { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #94a3b8; font-size: 13px; font-style: italic; }
+      .meta { font-family: 'Courier New', monospace; fill: #94a3b8; font-size: 10px; letter-spacing: 1.5px; }
+      @keyframes heartBeat {
+        0%, 100% { transform: scale(0.94); }
+        25% { transform: scale(1.07); }
+        45% { transform: scale(0.98); }
+        65% { transform: scale(1.05); }
+      }
+      @keyframes traceGlow {
+        0% { stroke-dashoffset: 600; opacity: 0.4; }
+        50% { stroke-dashoffset: 0; opacity: 1; }
+        100% { stroke-dashoffset: -600; opacity: 0.4; }
+      }
+      @keyframes scanBar {
+        0% { width: 40px; }
+        50% { width: 170px; }
+        100% { width: 40px; }
+      }
+      .beat { transform-origin: 498px 170px; animation: heartBeat 2.2s ease-in-out infinite; }
+      .trace { stroke-dasharray: 120 35; animation: traceGlow 6s linear infinite; }
+      .progress { animation: scanBar 4s ease-in-out infinite; }
+    </style>
+  </defs>
+  <rect width="680" height="340" rx="12" fill="url(#heartBg)" stroke="#27272a" stroke-width="1.5" />
+  <rect x="28" y="28" width="215" height="24" rx="4" fill="#231016" stroke="#9f1239" stroke-width="1" />
+  <circle cx="42" cy="40" r="3.5" fill="#fb7185" />
+  <text x="54" y="44" class="hud-text">02 // PARAMETRIC MATH</text>
+  <text x="28" y="95" class="title">CARDIOID</text>
+  <text x="28" y="128" class="title">HARMONICS</text>
+  <rect x="28" y="144" width="65" height="3" fill="#f43f5e" />
+  <rect x="99" y="144" width="24" height="3" fill="#881337" />
+  <text x="28" y="176" class="desc">Parametric heart curve</text>
+  <text x="28" y="195" class="desc">plotted with trigonometric</text>
+  <text x="28" y="214" class="desc">vectors in Python.</text>
+  <line x1="28" y1="262" x2="310" y2="262" stroke="#27272a" stroke-width="1" />
+  <text x="28" y="282" class="meta">PYTHON • TURTLE • MATH • CSS</text>
+  <text x="28" y="300" class="meta" style="fill:#fb7185;">x = 16sin³(t) // LIVE RENDER</text>
+  <rect x="28" y="312" height="2.5" fill="#f43f5e" class="progress" />
+  <rect x="345" y="24" width="305" height="292" fill="#0d080b" stroke="#27272a" stroke-width="1" />
+  <path d="M345 44 V24 H365 M630 24 H650 V44 M345 296 V316 H365 M630 316 H650 V296" fill="none" stroke="#f43f5e" stroke-width="2" />
+  <line x1="498" y1="35" x2="498" y2="305" stroke="#27272a" stroke-width="1" stroke-dasharray="3 3" />
+  <line x1="358" y1="170" x2="638" y2="170" stroke="#27272a" stroke-width="1" stroke-dasharray="3 3" />
+  <g class="beat">
+    <path d="M498 242 C498 242 412 186 412 128 C412 96 438 78 464 78 C481 78 493 88 498 100 C503 88 515 78 532 78 C558 78 584 96 584 128 C584 186 498 242 498 242 Z" fill="#f43f5e" fill-opacity="0.16" stroke="#f43f5e" stroke-width="2.5" class="trace" />
+    <path d="M498 224 C498 224 430 180 430 132 C430 108 450 94 470 94 C484 94 494 102 498 112 C502 102 512 94 526 94 C546 94 566 108 566 132 C566 180 498 224 498 224 Z" fill="none" stroke="#fda4af" stroke-width="1.2" stroke-opacity="0.75" />
+  </g>
+</svg>
