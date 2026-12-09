@@ -8,7 +8,8 @@ I build practical, data-driven web applications and automation solutions with **
 - 💻 **Core Stack:** Python • MySQL • JavaScript • HTML5 & CSS3 • Streamlit • Git
 - 🎯 **Open to:** Software Developer, Python Developer, and Enterprise Tech / SAP roles
 - 📍 **Location:** Mumbai, India
-- 📫 **Connect with me:** www.linkedin.com/in/rehan-shaikh01 • [Email] to (shaikhrehann01@gmail.com)
+- 📫 **Connect with me:** www.linkedin.com/in/rehan-shaikh01
+- • [Email] to (shaikhrehann01@gmail.com)
 
 ---
 
