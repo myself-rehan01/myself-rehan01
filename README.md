@@ -49,10 +49,13 @@ I build practical, data-driven web applications and automation solutions with **
 
 <div align="center">
   <a href="https://github.com/myself-rehan01/python-creative-graphics">
-    <img src="./lily-card.svg" width="49%" alt="Lily Animation" />
+    <img src="./lily-card.svg" width="32.5%" alt="Lilium Orientalis 3D" />
   </a>
   <a href="https://github.com/myself-rehan01/python-creative-graphics">
-    <img src="./heart-card.svg" width="49%" alt="Heart Animation" />
+    <img src="./heart-card.svg" width="32.5%" alt="Typographic Heart Rings" />
+  </a>
+  <a href="https://github.com/myself-rehan01/python-creative-graphics">
+    <img src="./drops-card.svg" width="32.5%" alt="Crimson Love Drops" />
   </a>
 </div>
 
