@@ -1,0 +1,90 @@
+<svg width="680" height="340" viewBox="0 0 680 340" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="crimsonGlow" cx="72%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#22050c" />
+      <stop offset="65%" stop-color="#0b030c" />
+      <stop offset="100%" stop-color="#060208" />
+    </radialGradient>
+    <style>
+      .hud-tag { font-family: 'Courier New', monospace; fill: #fa1929; font-size: 10.5px; letter-spacing: 2px; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #f8fafc; font-size: 26px; font-weight: 400; letter-spacing: 3px; }
+      .desc { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #94a3b8; font-size: 12.5px; font-style: italic; }
+      .meta { font-family: 'Courier New', monospace; fill: #94a3b8; font-size: 10px; letter-spacing: 1px; }
+      .phrase { font-family: Arial, sans-serif; font-weight: bold; text-anchor: middle; }
+      @keyframes dropIn1 {
+        0% { transform: translateY(-22px); opacity: 0; fill: #ffc7c7; }
+        25% { transform: translateY(0px); opacity: 1; fill: #ffc7c7; }
+        45%, 85% { transform: translateY(0px); opacity: 1; fill: #fa1929; }
+        100% { opacity: 0.25; }
+      }
+      @keyframes dropIn2 {
+        0%, 15% { transform: translateY(-22px); opacity: 0; fill: #ffc7c7; }
+        40% { transform: translateY(0px); opacity: 1; fill: #ffc7c7; }
+        60%, 88% { transform: translateY(0px); opacity: 1; fill: #e60d24; }
+        100% { opacity: 0.25; }
+      }
+      @keyframes dropIn3 {
+        0%, 30% { transform: translateY(-22px); opacity: 0; fill: #ffc7c7; }
+        55% { transform: translateY(0px); opacity: 1; fill: #ffc7c7; }
+        75%, 92% { transform: translateY(0px); opacity: 1; fill: #b8041c; }
+        100% { opacity: 0.25; }
+      }
+      .d1 { animation: dropIn1 4.5s ease-out infinite; }
+      .d2 { animation: dropIn2 4.5s ease-out infinite; }
+      .d3 { animation: dropIn3 4.5s ease-out infinite; }
+    </style>
+  </defs>
+
+  <rect width="680" height="340" rx="12" fill="url(#crimsonGlow)" stroke="#27272a" stroke-width="1.5" />
+
+  
+  <rect x="26" y="24" width="225" height="22" rx="4" fill="#21060d" stroke="#991b1b" stroke-width="1" />
+  <circle cx="39" cy="35" r="3" fill="#fa1929" />
+  <text x="50" y="39" class="hud-tag">03 // MULTILINGUAL MESH</text>
+
+  <text x="26" y="84" class="title">CRIMSON</text>
+  <text x="26" y="114" class="title">LOVE DROPS</text>
+
+  <rect x="26" y="132" width="62" height="2.5" fill="#fa1929" />
+  <rect x="94" y="132" width="24" height="2.5" fill="#7f1d1d" />
+
+  <text x="26" y="162" class="desc">Scanline polygon solver packing</text>
+  <text x="26" y="180" class="desc">"I love you" in 20 languages</text>
+  <text x="26" y="198" class="desc">with cubic lift &amp; flash physics.</text>
+
+  <line x1="26" y1="248" x2="310" y2="248" stroke="#27272a" stroke-width="1" />
+  <text x="26" y="268" class="meta">PYTHON • TKINTER • SCANLINE FILL</text>
+  <text x="26" y="286" class="meta" style="fill:#fa1929;">20 LANGUAGES // #060208 CANVAS</text>
+
+  
+  <rect x="342" y="22" width="312" height="296" fill="#060208" stroke="#27272a" stroke-width="1" />
+  <path d="M342 42 V22 H362 M634 22 H654 V42 M342 298 V318 H362 M634 318 H654 V298" fill="none" stroke="#fa1929" stroke-width="2" />
+
+  
+  <path d="M498 258 C498 258 392 190 392 122 C392 84 422 62 454 62 C474 62 490 74 498 88 C506 74 522 62 542 62 C574 62 604 84 604 122 C604 190 498 258 498 258 Z" fill="none" stroke="#5c0011" stroke-width="1" stroke-dasharray="3 3" />
+
+  
+  <text x="452" y="96" font-size="9.5" class="phrase d1">I love you</text>
+  <text x="544" y="96" font-size="9.5" class="phrase d1">Te amo</text>
+
+  <text x="434" y="116" font-size="10" class="phrase d2">Je t'aime</text>
+  <text x="498" y="116" font-size="10.5" class="phrase d1">사랑해</text>
+  <text x="562" y="116" font-size="10" class="phrase d2">Ti amo</text>
+
+  <text x="432" y="136" font-size="9.5" class="phrase d3">Ich liebe dich</text>
+  <text x="502" y="136" font-size="10.5" class="phrase d1">愛してる</text>
+  <text x="564" y="136" font-size="9.5" class="phrase d2">我爱你</text>
+
+  <text x="444" y="156" font-size="9.5" class="phrase d2">Seni seviyorum</text>
+  <text x="546" y="156" font-size="9.5" class="phrase d3">Eu te amo</text>
+
+  <text x="456" y="176" font-size="9.5" class="phrase d1">Σ' αγαπώ</text>
+  <text x="538" y="176" font-size="9.5" class="phrase d2">Kocham cię</text>
+
+  <text x="470" y="196" font-size="9.5" class="phrase d3">Anh yêu em</text>
+  <text x="532" y="196" font-size="9.5" class="phrase d1">ฉันรักเธอ</text>
+
+  <text x="498" y="216" font-size="9.5" class="phrase d2">Aku cinta kamu</text>
+  <text x="498" y="236" font-size="9" class="phrase d1">Я тебя люблю</text>
+  <text x="498" y="252" font-size="8.5" class="phrase d3">I love you</text>
+</svg>
