@@ -23,8 +23,6 @@ I build practical, data-driven web applications and automation solutions with **
 ---
 ## 📊 GitHub Analytics
 
-## 📊 GitHub Analytics
-
 <div align="center">
   <img height="165" src="https://streak-stats.demolab.com?user=myself-rehan01&theme=tokyonight&hide_border=true" />
 </div>
