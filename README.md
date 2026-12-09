@@ -8,8 +8,7 @@ I build practical, data-driven web applications and automation solutions with **
 - 💻 **Core Stack:** Python • MySQL • JavaScript • HTML5 & CSS3 • Streamlit • Git
 - 🎯 **Open to:** Software Developer, Python Developer, and Enterprise Tech / SAP roles
 - 📍 **Location:** Mumbai, India
-- 📫 **Connect with me:** www.linkedin.com/in/rehan-shaikh01
-- • [Email] to (shaikhrehann01@gmail.com)
+- 📫 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/rehan-shaikh01) • [Email](mailto:shaikhrehann01@gmail.com)
 
 ---
 
@@ -27,4 +26,6 @@ I build practical, data-driven web applications and automation solutions with **
 
 ### 📌 Featured Projects
 
-- **[Library Management System](#)** — Full-stack inventory, rent/buy workflow, and real-time OTP authentication built with **Python, Streamlit, MySQL & Cloudinary**.
+- **[Full-Stack E-Commerce & Digital Library Platform](https://github.com/myself-rehan01/fullstack-ecommerce-digital-library)** — End-to-end book & digital inventory storefront featuring dual rent/buy checkout workflows, real-time OTP authentication, and cloud asset management built with **Python, Streamlit, MySQL & Cloudinary**.
+
+
