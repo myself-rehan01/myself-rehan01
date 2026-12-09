@@ -23,15 +23,11 @@ I build practical, data-driven web applications and automation solutions with **
 ---
 ## 📊 GitHub Analytics
 
-<div align="center">
-  <img height="165" src="https://<div align="center">
-  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=myself-rehan01&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://streak-stats.demolab.com?user=myself-rehan01&theme=tokyonight&hide_border=true" />
-</div>/api?username=myself-rehan01&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://streak-stats.demolab.com?user=myself-rehan01&theme=tokyonight&hide_border=true" />
-</div>
+## 📊 GitHub Analytics
 
 <div align="center">
+  <img height="165" src="https://streak-stats.demolab.com?user=myself-rehan01&theme=tokyonight&hide_border=true" />
+</div>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myself-rehan01/myself-rehan01/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/myself-rehan01/myself-rehan01/output/github-contribution-grid-snake.svg" />
