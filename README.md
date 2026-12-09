@@ -6,6 +6,10 @@
   </a>
 </div>
 
+<h2>Hi there, I'm Rehan! <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px" /></h2>
+
+<img align="right" alt="Coding Animation" width="320" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" />
+
 I build practical, data-driven web applications and automation solutions with **Python, MySQL, JavaScript, and HTML/CSS**. Backed by 2 years of corporate operations and team leadership experience, I combine solid technical fundamentals with strong problem-solving, documentation, and execution skills.
 
 - 🔭 **Currently building:** Scalable Python web apps and sharpening my enterprise software & full-stack development skills
@@ -13,6 +17,8 @@ I build practical, data-driven web applications and automation solutions with **
 - 🎯 **Open to:** Software Developer, Python Developer, and Enterprise Tech / SAP roles
 - 📍 **Location:** Mumbai, India
 - 📫 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/rehan-shaikh01) • [Email](mailto:shaikhrehann01@gmail.com)
+
+<br clear="right"/>
 
 ---
 ## 📊 GitHub Analytics
@@ -24,14 +30,11 @@ I build practical, data-driven web applications and automation solutions with **
 
 ### 🛠️ Tech Stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=python,mysql,js,html,css,git,github,vscode&theme=dark" />
+  </a>
+</p>
 ---
 
 ### 📌 Featured Projects
