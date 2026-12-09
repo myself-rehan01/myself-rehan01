@@ -1,81 +1,151 @@
 <svg width="680" height="340" viewBox="0 0 680 340" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <radialGradient id="bgGlow" cx="72%" cy="50%" r="55%">
-      <stop offset="0%" stop-color="#2a1122" />
-      <stop offset="60%" stop-color="#110b12" />
-      <stop offset="100%" stop-color="#09080c" />
+    <radialGradient id="studioBg" cx="72%" cy="48%" r="55%">
+      <stop offset="0%" stop-color="#281622" />
+      <stop offset="62%" stop-color="#120e14" />
+      <stop offset="100%" stop-color="#0c0a0e" />
     </radialGradient>
-    <radialGradient id="petalGrad" cx="50%" cy="40%" r="60%">
-      <stop offset="0%" stop-color="#fff0f6" />
-      <stop offset="45%" stop-color="#f472b6" />
-      <stop offset="100%" stop-color="#9d174d" />
+    <radialGradient id="stargazerPetal" cx="50%" cy="22%" r="72%">
+      <stop offset="0%" stop-color="#61ad2e" />
+      <stop offset="22%" stop-color="#bd144f" />
+      <stop offset="62%" stop-color="#ed6194" />
+      <stop offset="92%" stop-color="#fcf7f5" />
+      <stop offset="100%" stop-color="#ffffff" />
+    </radialGradient>
+    <radialGradient id="softRosePetal" cx="50%" cy="22%" r="72%">
+      <stop offset="0%" stop-color="#61ad2e" />
+      <stop offset="25%" stop-color="#d12e6b" />
+      <stop offset="68%" stop-color="#f28ab0" />
+      <stop offset="100%" stop-color="#fcf7f5" />
     </radialGradient>
     <style>
-      .hud-text { font-family: 'Courier New', monospace; fill: #f472b6; font-size: 11px; letter-spacing: 2px; }
-      .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #f8fafc; font-size: 28px; font-weight: 300; letter-spacing: 3px; }
-      .desc { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #94a3b8; font-size: 13px; font-style: italic; }
-      .meta { font-family: 'Courier New', monospace; fill: #94a3b8; font-size: 10px; letter-spacing: 1.5px; }
-      @keyframes pulseBloom {
-        0%, 100% { transform: scale(0.95) rotate(0deg); opacity: 0.85; }
-        50% { transform: scale(1.05) rotate(4deg); opacity: 1; }
+      .hud-tag { font-family: 'Courier New', monospace; fill: #f472b6; font-size: 10.5px; letter-spacing: 2px; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #d7e1eb; font-size: 26px; font-weight: 400; letter-spacing: 3px; }
+      .sub { font-family: 'Courier New', monospace; fill: #8796a5; font-size: 10px; letter-spacing: 1px; }
+      .desc { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #94a3b8; font-size: 12.5px; font-style: italic; }
+      .stage { font-family: 'Courier New', monospace; fill: #afc3eb; font-size: 10px; letter-spacing: 1px; }
+      @keyframes bloomPulse {
+        0%, 100% { transform: scale(0.95); }
+        50% { transform: scale(1.04); }
       }
-      @keyframes wireSpin {
-        0% { transform: rotate(0deg); stroke-dashoffset: 0; }
-        100% { transform: rotate(360deg); stroke-dashoffset: 120; }
+      @keyframes wireDraw {
+        0% { stroke-dashoffset: 180; opacity: 0.85; }
+        50% { stroke-dashoffset: 0; opacity: 0.45; }
+        100% { stroke-dashoffset: -180; opacity: 0.85; }
       }
-      @keyframes floatMote {
-        0%, 100% { transform: translateY(0px); opacity: 0.2; }
-        50% { transform: translateY(-14px); opacity: 0.95; }
+      @keyframes pollenFloat {
+        0%, 100% { transform: translateY(0px); opacity: 0.25; }
+        50% { transform: translateY(-16px); opacity: 0.95; }
       }
-      @keyframes scanBar {
-        0% { width: 40px; }
-        50% { width: 170px; }
-        100% { width: 40px; }
+      @keyframes hudProgress {
+        0% { width: 20px; }
+        100% { width: 270px; }
       }
-      .bloom { transform-origin: 495px 165px; animation: pulseBloom 4.5s ease-in-out infinite; }
-      .wire { transform-origin: 495px 165px; animation: wireSpin 18s linear infinite; stroke-dasharray: 6 4; }
-      .mote1 { animation: floatMote 3.2s ease-in-out infinite; }
-      .mote2 { animation: floatMote 4.1s ease-in-out infinite 1s; }
-      .mote3 { animation: floatMote 2.8s ease-in-out infinite 0.5s; }
-      .progress { animation: scanBar 4s ease-in-out infinite; }
+      .hero1 { transform-origin: 530px 185px; animation: bloomPulse 4.5s ease-in-out infinite; }
+      .hero2 { transform-origin: 435px 125px; animation: bloomPulse 5.2s ease-in-out infinite 0.7s; }
+      .hero3 { transform-origin: 430px 235px; animation: bloomPulse 4.8s ease-in-out infinite 1.3s; }
+      .wire-mesh { stroke-dasharray: 8 5; animation: wireDraw 7s linear infinite; }
+      .mote1 { animation: pollenFloat 3.4s ease-in-out infinite; }
+      .mote2 { animation: pollenFloat 4.2s ease-in-out infinite 1.1s; }
+      .mote3 { animation: pollenFloat 3.0s ease-in-out infinite 0.6s; }
+      .bar-fill { animation: hudProgress 6.5s ease-in-out infinite alternate; }
     </style>
   </defs>
-  <rect width="680" height="340" rx="12" fill="url(#bgGlow)" stroke="#27272a" stroke-width="1.5" />
-  <rect x="28" y="28" width="195" height="24" rx="4" fill="#1f121d" stroke="#831843" stroke-width="1" />
-  <circle cx="42" cy="40" r="3.5" fill="#f472b6" />
-  <text x="54" y="44" class="hud-text">01 // BOTANICAL 3D</text>
-  <text x="28" y="95" class="title">LILIUM</text>
-  <text x="28" y="128" class="title">ORIENTALIS</text>
-  <rect x="28" y="144" width="65" height="3" fill="#ec4899" />
-  <rect x="99" y="144" width="24" height="3" fill="#831843" />
-  <text x="28" y="176" class="desc">Procedural 3D Oriental lily</text>
-  <text x="28" y="195" class="desc">bouquet rendered frame-by-</text>
-  <text x="28" y="214" class="desc">frame in pure Python.</text>
-  <line x1="28" y1="262" x2="310" y2="262" stroke="#27272a" stroke-width="1" />
-  <text x="28" y="282" class="meta">PYTHON • NUMPY • OPENCV • CSS</text>
-  <text x="28" y="300" class="meta" style="fill:#f472b6;">PROCEDURAL // LIVE RENDER</text>
-  <rect x="28" y="312" height="2.5" fill="#ec4899" class="progress" />
-  <rect x="345" y="24" width="305" height="292" fill="#0d090f" stroke="#27272a" stroke-width="1" />
-  <path d="M345 44 V24 H365 M630 24 H650 V44 M345 296 V316 H365 M630 316 H650 V296" fill="none" stroke="#ec4899" stroke-width="2" />
-  <path d="M495 315 Q490 245 495 165" fill="none" stroke="#15803d" stroke-width="4" stroke-linecap="round" />
-  <path d="M493 265 Q445 245 430 265 Q460 278 493 265 Z" fill="#166534" />
-  <path d="M496 235 Q545 215 560 235 Q530 248 496 235 Z" fill="#15803d" />
-  <g class="wire" fill="none" stroke="#f472b6" stroke-opacity="0.35" stroke-width="1">
-    <ellipse cx="495" cy="165" rx="92" ry="30" transform="rotate(0 495 165)" />
-    <ellipse cx="495" cy="165" rx="92" ry="30" transform="rotate(60 495 165)" />
-    <ellipse cx="495" cy="165" rx="92" ry="30" transform="rotate(120 495 165)" />
+
+  <rect width="680" height="340" rx="12" fill="url(#studioBg)" stroke="#27272a" stroke-width="1.5" />
+
+  
+  <rect x="26" y="24" width="215" height="22" rx="4" fill="#1f121d" stroke="#831843" stroke-width="1" />
+  <circle cx="39" cy="35" r="3" fill="#f472b6" />
+  <text x="50" y="39" class="hud-tag">01 // SPECIMEN NO. 04</text>
+
+  <text x="26" y="84" class="title">LILIUM</text>
+  <text x="26" y="114" class="title">ORIENTALIS</text>
+  <text x="26" y="134" class="sub">3D PARAMETRIC BOTANICAL</text>
+
+  <rect x="26" y="146" width="62" height="2.5" fill="#ec4899" />
+  <rect x="94" y="146" width="24" height="2.5" fill="#831843" />
+
+  <text x="26" y="174" class="desc">3-bloom Oriental lily bouquet</text>
+  <text x="26" y="192" class="desc">with Bezier stems, SSS petals,</text>
+  <text x="26" y="210" class="desc">papillae &amp; pollen anthers.</text>
+
+  <line x1="26" y1="248" x2="310" y2="248" stroke="#27272a" stroke-width="1" />
+  <text x="26" y="268" class="stage">STAGE 03 // SSS &amp; PAPILLAE</text>
+  <text x="26" y="286" class="sub">PYTHON • NUMPY • OPENCV • FFMPEG</text>
+  <rect x="26" y="302" width="270" height="3" fill="#374151" />
+  <rect x="26" y="302" height="3" fill="#a5c3f0" class="bar-fill" />
+
+  
+  <rect x="342" y="22" width="312" height="296" fill="#0d090f" stroke="#27272a" stroke-width="1" />
+  <path d="M342 42 V22 H362 M634 22 H654 V42 M342 298 V318 H362 M634 318 H654 V298" fill="none" stroke="#ec4899" stroke-width="2" />
+
+  
+  <path d="M490 316 Q498 245 530 185" fill="none" stroke="#215926" stroke-width="4" stroke-linecap="round" />
+  <path d="M482 316 Q465 215 435 125" fill="none" stroke="#215926" stroke-width="3.5" stroke-linecap="round" />
+  <path d="M488 316 Q495 170 502 65" fill="none" stroke="#2d6e32" stroke-width="3" stroke-linecap="round" />
+  <path d="M475 268 Q432 252 415 270 Q448 282 475 268 Z" fill="#166534" />
+  <path d="M496 245 Q548 228 566 246 Q532 258 496 245 Z" fill="#15803d" />
+  <path d="M466 190 Q416 172 398 190 Q434 202 466 190 Z" fill="#166534" />
+
+  
+  <ellipse cx="502" cy="58" rx="9" ry="20" fill="#579e38" stroke="#86efac" stroke-width="0.6" />
+
+  
+  <g class="wire-mesh" fill="none" stroke="#ffb8d6" stroke-width="0.8">
+    <ellipse cx="530" cy="185" rx="68" ry="26" transform="rotate(25 530 185)" />
+    <ellipse cx="530" cy="185" rx="68" ry="26" transform="rotate(85 530 185)" />
+    <ellipse cx="435" cy="125" rx="54" ry="20" transform="rotate(-15 435 125)" />
   </g>
-  <g class="bloom">
-    <path d="M495 165 C475 115 480 85 495 72 C510 85 515 115 495 165 Z" fill="url(#petalGrad)" />
-    <path d="M495 165 C475 115 480 85 495 72 C510 85 515 115 495 165 Z" fill="url(#petalGrad)" transform="rotate(60 495 165)" />
-    <path d="M495 165 C475 115 480 85 495 72 C510 85 515 115 495 165 Z" fill="url(#petalGrad)" transform="rotate(120 495 165)" />
-    <path d="M495 165 C475 115 480 85 495 72 C510 85 515 115 495 165 Z" fill="url(#petalGrad)" transform="rotate(180 495 165)" />
-    <path d="M495 165 C475 115 480 85 495 72 C510 85 515 115 495 165 Z" fill="url(#petalGrad)" transform="rotate(240 495 165)" />
-    <path d="M495 165 C475 115 480 85 495 72 C510 85 515 115 495 165 Z" fill="url(#petalGrad)" transform="rotate(300 495 165)" />
-    <circle cx="495" cy="165" r="8" fill="#fef08a" />
+
+  
+  <g class="hero2">
+    <path d="M435 125 C422 92 426 72 435 64 C444 72 448 92 435 125 Z" fill="url(#softRosePetal)" />
+    <path d="M435 125 C422 92 426 72 435 64 C444 72 448 92 435 125 Z" fill="url(#softRosePetal)" transform="rotate(60 435 125)" />
+    <path d="M435 125 C422 92 426 72 435 64 C444 72 448 92 435 125 Z" fill="url(#softRosePetal)" transform="rotate(120 435 125)" />
+    <path d="M435 125 C422 92 426 72 435 64 C444 72 448 92 435 125 Z" fill="url(#softRosePetal)" transform="rotate(180 435 125)" />
+    <path d="M435 125 C422 92 426 72 435 64 C444 72 448 92 435 125 Z" fill="url(#softRosePetal)" transform="rotate(240 435 125)" />
+    <path d="M435 125 C422 92 426 72 435 64 C444 72 448 92 435 125 Z" fill="url(#softRosePetal)" transform="rotate(300 435 125)" />
+    <circle cx="435" cy="125" r="4.5" fill="#c24d12" />
   </g>
-  <circle cx="415" cy="120" r="2.2" fill="#fde047" class="mote1" />
-  <circle cx="575" cy="140" r="2" fill="#f9a8d4" class="mote2" />
-  <circle cx="445" cy="215" r="1.8" fill="#fde047" class="mote3" />
-  <circle cx="555" cy="210" r="2.5" fill="#f472b6" class="mote1" />
+
+  
+  <g class="hero3">
+    <path d="M430 235 C419 208 422 192 430 185 C438 192 441 208 430 235 Z" fill="url(#softRosePetal)" />
+    <path d="M430 235 C419 208 422 192 430 185 C438 192 441 208 430 235 Z" fill="url(#softRosePetal)" transform="rotate(72 430 235)" />
+    <path d="M430 235 C419 208 422 192 430 185 C438 192 441 208 430 235 Z" fill="url(#softRosePetal)" transform="rotate(144 430 235)" />
+    <path d="M430 235 C419 208 422 192 430 185 C438 192 441 208 430 235 Z" fill="url(#softRosePetal)" transform="rotate(216 430 235)" />
+    <path d="M430 235 C419 208 422 192 430 185 C438 192 441 208 430 235 Z" fill="url(#softRosePetal)" transform="rotate(288 430 235)" />
+    <circle cx="430" cy="235" r="4" fill="#c24d12" />
+  </g>
+
+  
+  <g class="hero1">
+    <path d="M530 185 C514 142 518 116 530 106 C542 116 546 142 530 185 Z" fill="url(#stargazerPetal)" />
+    <path d="M530 185 C514 142 518 116 530 106 C542 116 546 142 530 185 Z" fill="url(#stargazerPetal)" transform="rotate(60 530 185)" />
+    <path d="M530 185 C514 142 518 116 530 106 C542 116 546 142 530 185 Z" fill="url(#stargazerPetal)" transform="rotate(120 530 185)" />
+    <path d="M530 185 C514 142 518 116 530 106 C542 116 546 142 530 185 Z" fill="url(#stargazerPetal)" transform="rotate(180 530 185)" />
+    <path d="M530 185 C514 142 518 116 530 106 C542 116 546 142 530 185 Z" fill="url(#stargazerPetal)" transform="rotate(240 530 185)" />
+    <path d="M530 185 C514 142 518 116 530 106 C542 116 546 142 530 185 Z" fill="url(#stargazerPetal)" transform="rotate(300 530 185)" />
+    
+    <circle cx="527" cy="156" r="1.4" fill="#5c081e" />
+    <circle cx="534" cy="152" r="1.4" fill="#5c081e" />
+    <circle cx="554" cy="172" r="1.4" fill="#5c081e" />
+    <circle cx="552" cy="198" r="1.4" fill="#5c081e" />
+    <circle cx="508" cy="198" r="1.4" fill="#5c081e" />
+    <circle cx="506" cy="172" r="1.4" fill="#5c081e" />
+    
+    <ellipse cx="530" cy="162" rx="4" ry="1.8" fill="#c24d12" />
+    <ellipse cx="550" cy="175" rx="4" ry="1.8" fill="#f09424" transform="rotate(45 550 175)" />
+    <ellipse cx="548" cy="198" rx="4" ry="1.8" fill="#c24d12" transform="rotate(-30 548 198)" />
+    <ellipse cx="512" cy="198" rx="4" ry="1.8" fill="#f09424" transform="rotate(30 512 198)" />
+    <ellipse cx="510" cy="175" rx="4" ry="1.8" fill="#c24d12" transform="rotate(-45 510 175)" />
+    <circle cx="530" cy="185" r="4" fill="#9e2e59" />
+  </g>
+
+  
+  <circle cx="385" cy="95" r="2.2" fill="#fde047" class="mote1" />
+  <circle cx="615" cy="130" r="2" fill="#f9a8d4" class="mote2" />
+  <circle cx="395" cy="275" r="2" fill="#fde047" class="mote3" />
+  <circle cx="605" cy="260" r="2.4" fill="#f472b6" class="mote1" />
 </svg>
