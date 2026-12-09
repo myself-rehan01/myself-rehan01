@@ -1,0 +1,81 @@
+<svg width="680" height="340" viewBox="0 0 680 340" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bgGlow" cx="72%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#2a1122" />
+      <stop offset="60%" stop-color="#110b12" />
+      <stop offset="100%" stop-color="#09080c" />
+    </radialGradient>
+    <radialGradient id="petalGrad" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#fff0f6" />
+      <stop offset="45%" stop-color="#f472b6" />
+      <stop offset="100%" stop-color="#9d174d" />
+    </radialGradient>
+    <style>
+      .hud-text { font-family: 'Courier New', monospace; fill: #f472b6; font-size: 11px; letter-spacing: 2px; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #f8fafc; font-size: 28px; font-weight: 300; letter-spacing: 3px; }
+      .desc { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #94a3b8; font-size: 13px; font-style: italic; }
+      .meta { font-family: 'Courier New', monospace; fill: #94a3b8; font-size: 10px; letter-spacing: 1.5px; }
+      @keyframes pulseBloom {
+        0%, 100% { transform: scale(0.95) rotate(0deg); opacity: 0.85; }
+        50% { transform: scale(1.05) rotate(4deg); opacity: 1; }
+      }
+      @keyframes wireSpin {
+        0% { transform: rotate(0deg); stroke-dashoffset: 0; }
+        100% { transform: rotate(360deg); stroke-dashoffset: 120; }
+      }
+      @keyframes floatMote {
+        0%, 100% { transform: translateY(0px); opacity: 0.2; }
+        50% { transform: translateY(-14px); opacity: 0.95; }
+      }
+      @keyframes scanBar {
+        0% { width: 40px; }
+        50% { width: 170px; }
+        100% { width: 40px; }
+      }
+      .bloom { transform-origin: 495px 165px; animation: pulseBloom 4.5s ease-in-out infinite; }
+      .wire { transform-origin: 495px 165px; animation: wireSpin 18s linear infinite; stroke-dasharray: 6 4; }
+      .mote1 { animation: floatMote 3.2s ease-in-out infinite; }
+      .mote2 { animation: floatMote 4.1s ease-in-out infinite 1s; }
+      .mote3 { animation: floatMote 2.8s ease-in-out infinite 0.5s; }
+      .progress { animation: scanBar 4s ease-in-out infinite; }
+    </style>
+  </defs>
+  <rect width="680" height="340" rx="12" fill="url(#bgGlow)" stroke="#27272a" stroke-width="1.5" />
+  <rect x="28" y="28" width="195" height="24" rx="4" fill="#1f121d" stroke="#831843" stroke-width="1" />
+  <circle cx="42" cy="40" r="3.5" fill="#f472b6" />
+  <text x="54" y="44" class="hud-text">01 // BOTANICAL 3D</text>
+  <text x="28" y="95" class="title">LILIUM</text>
+  <text x="28" y="128" class="title">ORIENTALIS</text>
+  <rect x="28" y="144" width="65" height="3" fill="#ec4899" />
+  <rect x="99" y="144" width="24" height="3" fill="#831843" />
+  <text x="28" y="176" class="desc">Procedural 3D Oriental lily</text>
+  <text x="28" y="195" class="desc">bouquet rendered frame-by-</text>
+  <text x="28" y="214" class="desc">frame in pure Python.</text>
+  <line x1="28" y1="262" x2="310" y2="262" stroke="#27272a" stroke-width="1" />
+  <text x="28" y="282" class="meta">PYTHON • NUMPY • OPENCV • CSS</text>
+  <text x="28" y="300" class="meta" style="fill:#f472b6;">PROCEDURAL // LIVE RENDER</text>
+  <rect x="28" y="312" height="2.5" fill="#ec4899" class="progress" />
+  <rect x="345" y="24" width="305" height="292" fill="#0d090f" stroke="#27272a" stroke-width="1" />
+  <path d="M345 44 V24 H365 M630 24 H650 V44 M345 296 V316 H365 M630 316 H650 V296" fill="none" stroke="#ec4899" stroke-width="2" />
+  <path d="M495 315 Q490 245 495 165" fill="none" stroke="#15803d" stroke-width="4" stroke-linecap="round" />
+  <path d="M493 265 Q445 245 430 265 Q460 278 493 265 Z" fill="#166534" />
+  <path d="M496 235 Q545 215 560 235 Q530 248 496 235 Z" fill="#15803d" />
+  <g class="wire" fill="none" stroke="#f472b6" stroke-opacity="0.35" stroke-width="1">
+    <ellipse cx="495" cy="165" rx="92" ry="30" transform="rotate(0 495 165)" />
+    <ellipse cx="495" cy="165" rx="92" ry="30" transform="rotate(60 495 165)" />
+    <ellipse cx="495" cy="165" rx="92" ry="30" transform="rotate(120 495 165)" />
+  </g>
+  <g class="bloom">
+    <path d="M495 165 C475 115 480 85 495 72 C510 85 515 115 495 165 Z" fill="url(#petalGrad)" />
+    <path d="M495 165 C475 115 480 85 495 72 C510 85 515 115 495 165 Z" fill="url(#petalGrad)" transform="rotate(60 495 165)" />
+    <path d="M495 165 C475 115 480 85 495 72 C510 85 515 115 495 165 Z" fill="url(#petalGrad)" transform="rotate(120 495 165)" />
+    <path d="M495 165 C475 115 480 85 495 72 C510 85 515 115 495 165 Z" fill="url(#petalGrad)" transform="rotate(180 495 165)" />
+    <path d="M495 165 C475 115 480 85 495 72 C510 85 515 115 495 165 Z" fill="url(#petalGrad)" transform="rotate(240 495 165)" />
+    <path d="M495 165 C475 115 480 85 495 72 C510 85 515 115 495 165 Z" fill="url(#petalGrad)" transform="rotate(300 495 165)" />
+    <circle cx="495" cy="165" r="8" fill="#fef08a" />
+  </g>
+  <circle cx="415" cy="120" r="2.2" fill="#fde047" class="mote1" />
+  <circle cx="575" cy="140" r="2" fill="#f9a8d4" class="mote2" />
+  <circle cx="445" cy="215" r="1.8" fill="#fde047" class="mote3" />
+  <circle cx="555" cy="210" r="2.5" fill="#f472b6" class="mote1" />
+</svg>
