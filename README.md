@@ -28,6 +28,14 @@ I build practical, data-driven web applications and automation solutions with **
   <img height="165" src="https://streak-stats.demolab.com?user=myself-rehan01&theme=tokyonight&hide_border=true" />
 </div>
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myself-rehan01/myself-rehan01/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/myself-rehan01/myself-rehan01/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/myself-rehan01/myself-rehan01/output/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
+
 ### 🛠️ Tech Stack
 
 <p align="left">
