@@ -47,4 +47,15 @@ I build practical, data-driven web applications and automation solutions with **
 - **[Full-Stack E-Commerce & Digital Library Platform](https://github.com/myself-rehan01/fullstack-ecommerce-digital-library)** — End-to-end book & digital inventory storefront featuring dual rent/buy checkout workflows, real-time OTP authentication, and cloud asset management built with **Python, Streamlit, MySQL & Cloudinary**.
 - **[Python Creative Graphics & Procedural Animations](https://github.com/myself-rehan01/python-creative-graphics)** — Generative art and procedural animations (`heart.py`, `generate_lily_animation.py`, `drops.py`) built with **Python & CSS**.
 
+<div align="center">
+  <a href="https://github.com/myself-rehan01/python-creative-graphics">
+    <img src="./lily-card.svg" width="49%" alt="Lily Animation" />
+  </a>
+  <a href="https://github.com/myself-rehan01/python-creative-graphics">
+    <img src="./heart-card.svg" width="49%" alt="Heart Animation" />
+  </a>
+</div>
 
+<p align="center">
+  <a href="https://github.com/myself-rehan01/python-creative-graphics"><b>↗ INSPECT REPOSITORY: PYTHON CREATIVE GRAPHICS</b></a>
+</p>
