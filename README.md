@@ -1,6 +1,10 @@
-# Hi, I'm Rehan Shaikh 👋
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Rehan%20Shaikh&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=BSc%20CS%20Grad%20%7C%20Python%20%26%20Full-Stack%20Developer&descAlignY=58&descSize=18" width="100%" />
 
-### BSc Computer Science Graduate | Python & Web Developer | Enterprise Operations
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Full-Stack+Web+Apps+%26+Automation;Python+%E2%80%A2+MySQL+%E2%80%A2+JavaScript+%E2%80%A2+Streamlit;2+Years+Corporate+Operations+%26+Team+Leadership" alt="Typing SVG" />
+  </a>
+</div>
 
 I build practical, data-driven web applications and automation solutions with **Python, MySQL, JavaScript, and HTML/CSS**. Backed by 2 years of corporate operations and team leadership experience, I combine solid technical fundamentals with strong problem-solving, documentation, and execution skills.
 
